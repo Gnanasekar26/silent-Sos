@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#C62828" />
+    <meta name="description" content="SilentSOS Police Response Dashboard" />
+
+    <!-- Favicon: red police shield -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23C62828'/><text y='72' x='50' text-anchor='middle' font-size='58'>🚔</text></svg>" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Teko:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <title>SilentSOS — Police Dashboard</title>
+
+    <style>
+      html, body, #root { height: 100%; margin: 0; padding: 0; background: #0D0A14; }
+      /* Pre-mount splash */
+      #root:empty::after {
+        content: 'SILENTSOS · POLICE';
+        position: fixed; inset: 0;
+        display: flex; align-items: center; justify-content: center;
+        font-family: 'Teko', sans-serif;
+        font-size: 30px; letter-spacing: 0.2em;
+        color: #C62828; background: #0D0A14;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>JavaScript is required to run SilentSOS Police Dashboard.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
